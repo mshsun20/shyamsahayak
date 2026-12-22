@@ -1,13 +1,9 @@
-
 import KnowledgeBase from "../../../models/knowledgeBase.model.js";
 import KnowledgeBaseCategory from "../../../models/knowledgeBaseCategory.model.js";
-
 import kbConfig from "../../../config/kbAI.config.js";
-
 import {
     generateQueryEmbedding,
 } from "../../../services/knowledgeBaseAI/embedding.service.js";
-
 import {
     searchKnowledgeBaseVectors,
 } from "../../../services/knowledgeBaseAI/vector.service.js";

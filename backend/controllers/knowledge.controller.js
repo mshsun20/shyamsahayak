@@ -7,7 +7,7 @@ import {
     readByUniqueKeyFunction,
     updateFunction,
     deleteFunction
-} from "../services/knowledgeBase.service.js";
+} from "../services/knowledge.service.js";
 import KnowledgeBaseCategory from "../models/knowledgeBaseCategory.model.js";
 import {
     uploadMultipleFiles,
@@ -830,7 +830,7 @@ const reindexAll = async (_req, res) => {
 
 // --------------------------------------------------
 // EXPORT CONTROLLER
-// --------------------------------------------------
+// -------------------------------------------------
 
 const KnowledgeBase = {
     create,
