@@ -117,6 +117,7 @@ export default function Users() {
       "Employee Name",
       "Employee ID",
       "Role",
+      "Privilege",
       "Reporting Manager",
       "Assigned Territory",
       "Status",
@@ -126,6 +127,7 @@ export default function Users() {
       u.fullName,
       u.employeeId,
       u.role.name,
+      u.privilege.name,
       u.reportingDetails?.map(r => r?.reportingManager?.fullName)?.join(", "),
       u.reportingDetails?.map(r => r?.territory)?.join(", "),
       u.status,
@@ -234,6 +236,7 @@ export default function Users() {
                 <th className="px-4 py-3 font-semibold">Name</th>
                 <th className="px-4 py-3 font-semibold">User ID</th>
                 <th className="px-4 py-3 font-semibold">Role</th>
+                <th className="px-4 py-3 font-semibold">Privilege</th>
                 <th className="px-4 py-3 font-semibold">Reporting Manager</th>
                 <th className="px-4 py-3 font-semibold">Assigned Territory</th>
                 <th className="px-4 py-3 font-semibold">Status</th>
@@ -279,6 +282,7 @@ export default function Users() {
                   </td>
                   <td className="px-4 py-3 text-gray-600">{user.userId}</td>
                   <td className="px-4 py-3 text-gray-600">{user.role?.name}</td>
+                  <td className="px-4 py-3 text-gray-600">{user.privilege?.name}</td>
                   <td className="px-4 py-3">
                     <p className="text-xs text-gray-400">
                       {user.reportingDetails?.length > 0
