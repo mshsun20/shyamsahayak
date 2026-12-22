@@ -7,7 +7,7 @@ import {
     readByUniqueKeyFunction,
     updateFunction,
     deleteFunction
-} from "../services/knowledge.service.js";
+} from "../services/kb.service.js";
 import KnowledgeBaseCategory from "../models/knowledgeBaseCategory.model.js";
 import {
     uploadMultipleFiles,
