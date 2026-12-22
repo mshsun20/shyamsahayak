@@ -1,7 +1,7 @@
 import express from "express";
 const knowledgeBaseRouter = express.Router();
-import KnowledgeBase from "../controllers/knowledge.controller.js";
-import KnowledgeBaseCategory from "../controllers/knowledgeCategory.controller.js";
+import KnowledgeBase from "../controllers/knowledgeBase.controller.js";
+import KnowledgeBaseCategory from "../controllers/knowledgeBaseCategory.controller.js";
 import { unifiedAuthProtect } from "../middlewares/auth.middleware.js";
 import { requirePermission } from "../middlewares/permission.middleware.js";
 import fileUpload from "../middlewares/filUpload.middleware.js";
