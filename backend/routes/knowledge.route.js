@@ -8,7 +8,7 @@ import fileUpload from "../middlewares/filUpload.middleware.js";
 
 knowledgeBaseRouter.use(unifiedAuthProtect);
 
-// Category routes must precede /:id routes.
+// Category routes must precede /:id routes
 knowledgeBaseRouter.get("/categories", KnowledgeBaseCategory.list);
 knowledgeBaseRouter.post("/categories", KnowledgeBaseCategory.create);
 knowledgeBaseRouter.patch("/categories/:id", KnowledgeBaseCategory.update);
