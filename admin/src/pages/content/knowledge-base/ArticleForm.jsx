@@ -850,7 +850,7 @@ export default function ArticleForm() {
 
               {categoriesLoaded &&
                 categories.length === 0 &&
-                !category && (
+                !errors.category && (
                   <p className="text-xs text-danger mt-1">
                     No active categories. Add one in Configuration
                     → Knowledge Category Master.
